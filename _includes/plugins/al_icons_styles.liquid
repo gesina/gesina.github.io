@@ -1,0 +1,5 @@
+{% comment %}
+  Overrides the version from al_folio_core: icons are local SVG files
+  (see assets/css/icons.css) instead of third-party icon fonts.
+{% endcomment %}
+<link rel="stylesheet" href="{{ '/assets/css/icons.css' | relative_url | bust_file_cache }}">

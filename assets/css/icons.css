@@ -1,0 +1,105 @@
+/*
+ * Icons from figures/icons, used in place of the icon fonts Font Awesome and Academicons.
+ * The theme and jekyll-socials select icons by class, e.g. <i class="fa-brands fa-github">.
+ * The SVG file is only the mask, so an icon has the color of the surrounding text.
+ *
+ * To add an icon: save the SVG file in figures/icons and add a rule for its class below.
+ */
+
+.fa-solid,
+.fa-brands,
+.ai {
+  display: inline-block;
+  line-height: 1;
+}
+
+.fa-solid::before,
+.fa-brands::before,
+.ai::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: currentColor;
+  /* An icon without a rule below stays invisible instead of showing a filled square */
+  -webkit-mask: linear-gradient(transparent, transparent) center / contain no-repeat;
+  mask: linear-gradient(transparent, transparent) center / contain no-repeat;
+}
+
+.fa-envelope::before {
+  -webkit-mask-image: url("../../figures/icons/envelope.svg");
+  mask-image: url("../../figures/icons/envelope.svg");
+}
+
+.fa-github::before {
+  -webkit-mask-image: url("../../figures/icons/github.svg");
+  mask-image: url("../../figures/icons/github.svg");
+}
+
+.fa-linkedin::before {
+  -webkit-mask-image: url("../../figures/icons/linkedin.svg");
+  mask-image: url("../../figures/icons/linkedin.svg");
+}
+
+.ai-orcid::before {
+  -webkit-mask-image: url("../../figures/icons/orcid.svg");
+  mask-image: url("../../figures/icons/orcid.svg");
+}
+
+.ai-google-scholar::before {
+  -webkit-mask-image: url("../../figures/icons/google-scholar.svg");
+  mask-image: url("../../figures/icons/google-scholar.svg");
+}
+
+.ai-researchgate::before {
+  -webkit-mask-image: url("../../figures/icons/researchgate.svg");
+  mask-image: url("../../figures/icons/researchgate.svg");
+}
+
+.fa-magnifying-glass::before {
+  -webkit-mask-image: url("../../figures/icons/magnifying-glass.svg");
+  mask-image: url("../../figures/icons/magnifying-glass.svg");
+}
+
+.fa-moon::before {
+  -webkit-mask-image: url("../../figures/icons/moon.svg");
+  mask-image: url("../../figures/icons/moon.svg");
+}
+
+.fa-sun::before {
+  -webkit-mask-image: url("../../figures/icons/sun.svg");
+  mask-image: url("../../figures/icons/sun.svg");
+}
+
+.fa-circle-info::before {
+  -webkit-mask-image: url("../../figures/icons/circle-info.svg");
+  mask-image: url("../../figures/icons/circle-info.svg");
+}
+
+.fa-clipboard::before {
+  -webkit-mask-image: url("../../figures/icons/clipboard.svg");
+  mask-image: url("../../figures/icons/clipboard.svg");
+}
+
+.fa-clipboard-check::before {
+  -webkit-mask-image: url("../../figures/icons/clipboard-check.svg");
+  mask-image: url("../../figures/icons/clipboard-check.svg");
+}
+
+/* Theme toggle for the system setting: left half disc, right half sun.
+   The theme clips the two halves, but fills them with Font Awesome glyphs. */
+i.fa-half-sun-moon::before,
+i.fa-half-sun-moon::after {
+  content: "";
+  background-color: currentColor;
+}
+
+i.fa-half-sun-moon::before {
+  border-radius: 50%;
+}
+
+i.fa-half-sun-moon::after {
+  -webkit-mask: url("../../figures/icons/sun.svg") center / contain no-repeat;
+  mask: url("../../figures/icons/sun.svg") center / contain no-repeat;
+}

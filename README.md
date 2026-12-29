@@ -15,6 +15,7 @@ the [al-folio][al-folio] theme, and [Github Pages][gh-pages].
 - `figures/publication_preview/`: preview images of the publications
 - `figures/venue_logos/`: logos used in `_data/venues.yml`
 - `figures/icons/`: icons from [Font Awesome Free][fontawesome] (CC BY 4.0)
+- `assets/css/icons.css`: assigns the icons to the icon classes used by the theme
 - `resources/`: slides and other downloads
 
 ## Update the publications
@@ -54,4 +55,5 @@ Template files taken from al-folio are under the MIT License, see `LICENSE-al-fo
 
 [jekyll]: https://jekyllrb.com/docs/ "Jekyll static web page generator"
 [al-folio]: https://github.com/alshedivat/al-folio "al-folio Jekyll theme"
+[fontawesome]: https://fontawesome.com/license/free "Font Awesome Free License"
 [gh-pages]: https://pages.github.com/ "Github Pages for user websites hosted by Github"

@@ -9,8 +9,12 @@ the [al-folio][al-folio] theme, and [Github Pages][gh-pages].
 - `_pages/`: page contents
 - `_bibliography/papers.bib`: publications, exported from Zotero (do not edit by hand)
 - `_data/socials.yml`: social media links
+- `_data/venues.yml`: logos and links for the publication field `abbr`
 - `_config.yml`: site settings
 - `_layouts/bib.liquid`: layout of one publication; overrides the version from the theme
+- `figures/publication_preview/`: preview images of the publications
+- `figures/venue_logos/`: logos used in `_data/venues.yml`
+- `figures/icons/`: icons from [Font Awesome Free][fontawesome] (CC BY 4.0)
 - `resources/`: slides and other downloads
 
 ## Update the publications
@@ -26,6 +30,13 @@ Papers with the field `favorite` are listed on the start page. Additional fields
     arXiv: 2304.14864
     tex.addendum: Best Industry Paper Award. Authors ordered alphabetically.
     tex.favorite: true
+    tex.preview: schwalbe2023comprehensive.svg
+
+The field `preview` names the image shown to the left of the publication.
+The image files are in `figures/publication_preview/`, named by citation key.
+
+The field `abbr` (e.g. `tex.abbr: uni-regensburg`) shows a badge above the preview image.
+If `_data/venues.yml` defines a `logo` for the abbreviation, the logo is shown instead of the text.
 
 ## Build locally
 

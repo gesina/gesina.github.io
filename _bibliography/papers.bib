@@ -9,6 +9,7 @@
   doi = {10.1109/IV66570.2026.11625210},
   url = {https://ieeexplore.ieee.org/document/11625210},
   abstract = {Semantic segmentation is essential for reliable scene understanding in autonomous driving, but generalization across unseen domains remains a major challenge. Domain Generalization (DG) addresses this issue by learning domain-invariant representations without access to the target domain. Image transformations, e.g. to the frequency space, are a popular technique in DG to obtain more domain-invariant input modalities. However, existing approaches lack in utilizing both the original RGB-modality and the domain-invariant auxiliary modality effectively together. For this reason, we propose a dual-encoder architecture that performs hierarchical feature fusion via cross-attention in an intra-modal setting to effectively harness both modalities. It combines RGB features with auxiliary representations derived directly from the input image, such as the Fast Fourier Transform (FFT), Discrete Cosine Transform (DCT), edge maps, and color transformations (HSV, Lab). The two encoders are fused repeatedly across multiple hierarchical levels via cross-attention and a learned gating mechanism, enabling effective integration of complementary information without requiring external sensors or additional data sources.Evaluated in the synthetic-to-real setting, our approach demonstrates improved robustness to domain shifts in several target-domain settings and achieves competitive or higher segmentation performance depending on the target domain, highlighting the potential of hierarchical intra-modal fusion for domain-generalized scene understanding in autonomous driving.},
+  preview = {batje2026intramodal.svg},
   keywords = {Computer vision,Computers,Conferences,cross-attention,Discrete cosine transforms,Domain generalization,gated fusion,Learning (artificial intelligence),Manuals,Modeling,Printing,semantic segmentation,Semantic segmentation,synthetic-to-real transfer,Training}
 }
 
@@ -22,11 +23,14 @@
   month = oct,
   series = {{{CEUR Workshop Proceedings}}},
   volume = {4142},
+  eprint = {2510.03320},
   pages = {153--165},
   publisher = {CEUR},
   address = {Bologna, Italy},
   issn = {1613-0073},
-  url = {https://ceur-ws.org/Vol-4142/#paper17}
+  url = {https://ceur-ws.org/Vol-4142/#paper17},
+  archiveprefix = {arXiv},
+  preview = {dankworth2025attacka.svg}
 }
 
 @incollection{houben2022inspect,
@@ -55,7 +59,8 @@
   author = {Keser, Mert and Schwalbe, Gesina and Nowzad, Azarm and Knoll, Alois},
   year = 2023,
   pages = {3890--3899},
-  url = {https://openaccess.thecvf.com/content/CVPR2023W/SAIAD/html/Keser_Interpretable_Model-Agnostic_Plausibility_Verification_for_2D_Object_Detectors_Using_Domain-Invariant_CVPRW_2023_paper.html}
+  url = {https://openaccess.thecvf.com/content/CVPR2023W/SAIAD/html/Keser_Interpretable_Model-Agnostic_Plausibility_Verification_for_2D_Object_Detectors_Using_Domain-Invariant_CVPRW_2023_paper.html},
+  preview = {keser2023interpretable.svg}
 }
 
 @inproceedings{keser2024unveiling,
@@ -74,6 +79,7 @@
   abstract = {Ontological commitment, i.e., used concepts, relations, and assumptions, are a corner stone of qualitative reasoning (QR) models. The state-of-the-art for processing raw inputs, though, are deep neural networks (DNNs), nowadays often based off from multimodal foundation models. These automatically learn rich representations of concepts and respective reasoning. Unfortunately, the learned qualitative knowledge is opaque, preventing easy inspection, validation, or adaptation against available QR models. So far, it is possible to associate pre-defined concepts with latent representations of DNNs, but extractable relations are mostly limited to semantic similarity. As a next step towards QR for validation and verification of DNNs: Concretely, we propose a method that extracts the learned superclass hierarchy from a multimodal DNN for a given set of leaf concepts. Under the hood we (1) obtain leaf concept embeddings using the DNN's textual input modality; (2) apply hierarchical clustering to them, using that DNNs encode semantic similarities via vector distances; and (3) label the such-obtained parent concepts using search in available ontologies from QR. An initial evaluation study shows that meaningful ontological class hierarchies can be extracted from state-of-the-art foundation models. Furthermore, we demonstrate how to validate and verify a DNN's learned representations against given ontologies. Lastly, we discuss potential future applications in the context of QR.},
   archiveprefix = {arXiv},
   copyright = {All rights reserved},
+  preview = {keser2024unveiling.svg},
   keywords = {Computer Science - Artificial Intelligence,Computer Science - Computer Vision and Pattern Recognition}
 }
 
@@ -90,6 +96,7 @@
   url = {https://bmvc2025.bmva.org/proceedings/1036/},
   abstract = {Deep neural networks (DNNs) remain challenged by distribution shifts in complex open-world domains like automated driving (AD): Robustness against yet unknown novel objects (semantic shift) or styles like lighting conditions (covariate shift) cannot be guaranteed. Hence, reliable operation-time monitors for identification of out-of-training-data-distribution (OOD) scenarios are imperative. Current approaches for OOD classification are untested for complex domains like AD, are limited in the kinds of shifts they detect, or even require supervision with OOD samples. To prepare for unanticipated shifts, we instead establish a framework around a principled, unsupervised and model-agnostic method that unifies detection of semantic and covariate shifts: Find a full model of the training data's feature distribution, to then use its density at new points as in-distribution (ID) score. To implement this, we propose to combine Vision Foundation Models (VFMs) as feature extractors with density modeling techniques. Through a comprehensive benchmark of 4 VFMs with different backbone architectures and 5 density-modeling techniques against established baselines, we provide the first systematic evaluation of OOD classification capabilities of VFMs across diverse conditions. A comparison with state-of-the-art binary OOD classification methods reveals that VFM embeddings with density estimation outperform existing approaches in identifying OOD inputs. Additionally, we show that our method detects high-risk inputs likely to cause errors in downstream tasks, thereby improving overall performance. Overall, VFMs, when coupled with robust density modeling techniques, are promising to realize model-agnostic, unsupervised, reliable safety monitors in complex vision tasks},
   archiveprefix = {arXiv},
+  preview = {keser2025benchmarking.svg},
   keywords = {Computer Science - Computer Vision and Pattern Recognition}
 }
 
@@ -104,7 +111,8 @@
   address = {Cham},
   doi = {10.1007/978-3-032-05435-7_16},
   abstract = {The superior performance of neural networks (NNs) in safety-critical situations like automated driving (AD) vision is challenged by so-called out-of-distribution (OoD) examples: These are samples that are improbable according to the training data's distribution, such as novel object classes. In such unusual cases, NNs are prone to produce erroneous predictions with high confidence. Therefore, real-time capable localization of OoD areas in input images is needed, enabling appropriate caution if OoD locations conflict with the AD trajectory. A promising direction is computationally efficient hidden-layer ``distribution-based'' OoD monitoring methods. They model the activation values of neurons in a given hidden layer of the NN (so-called latent features) using probability distributions. During runtime, they then flag images yielding low probability as OoD. These methods have been successfully applied to classification, but neither to OoD localization nor object segmentation NNs. This paper investigates how far these monitoring techniques can be adapted to OoD localization and performs an extensive case study with several monitoring techniques. Additionally, we examine potential influence factors like NN architecture and training data. Our results demonstrate that this is a promising direction for efficient OoD localization.},
-  isbn = {978-3-032-05435-7}
+  isbn = {978-3-032-05435-7},
+  preview = {kretinsky2026hiddenlayer.png}
 }
 
 @inproceedings{lee2025conceptbased,
@@ -114,14 +122,17 @@
   author = {Lee, Jae Hee and Mikriukov, Georgii and Schwalbe, Gesina and Wermter, Stefan and Wolter, Diedrich},
   editor = {Del Bue, Alessio and Canton, Cristian and {Pont-Tuset}, Jordi and Tommasi, Tatiana},
   year = 2025,
+  eprint = {2409.13456},
   pages = {266--287},
   publisher = {Springer Nature Switzerland},
   address = {Cham},
   doi = {10.1007/978-3-031-92648-8_17},
   url = {https://arxiv.org/abs/2409.13456},
   abstract = {Concept-based XAI (C-XAI) approaches to explaining neural vision models are a promising field of research, since explanations that refer to concepts (i.e., semantically meaningful parts in an image) are intuitive to understand and go beyond saliency-based techniques that only reveal relevant regions. Given the remarkable progress in this field in recent years, it is time for the community to take a critical look at the advances and trends. Consequently, this paper reviews C-XAI methods to identify interesting and underexplored areas and proposes future research directions. To this end, we consider three main directions: the choice of concepts to explain, the choice of concept representation, and how we can control concepts. For the latter, we propose techniques and draw inspiration from the field of knowledge representation and learning, showing how this could enrich future C-XAI research.},
+  archiveprefix = {arXiv},
   favorite = {true},
   isbn = {978-3-031-92648-8},
+  preview = {lee2025conceptbased.svg},
   keywords = {Concept Control,Concept Embedding Analysis,Concept-Based Explainable AI,Knowledge Representation,Neuro-Symbolic AI}
 }
 
@@ -142,6 +153,7 @@
   abstract = {Analysis of how semantic concepts are represented within Convolutional Neural Networks (CNNs) is a widely used approach in Explainable Artificial Intelligence (XAI) for interpreting CNNs. A motivation is the need for transparency in safety-critical AI-based systems, as mandated in various domains like automated driving. However, to use the concept representations for safety-relevant purposes, like inspection or error retrieval, these must be of high quality and, in particular, stable. This paper focuses on two stability goals when working with concept representations in computer vision CNNs: stability of concept retrieval and of concept attribution. The guiding use-case is a post-hoc explainability framework for object detection (OD) CNNs, towards which existing concept analysis (CA) methods are successfully adapted. To address concept retrieval stability, we propose a novel metric that considers both concept separation and consistency, and is agnostic to layer and concept representation dimensionality. We then investigate impacts of concept abstraction level, number of concept training samples, CNN size, and concept representation dimensionality on stability. For concept attribution stability we explore the effect of gradient instability on gradient-based explainability methods. The results on various CNNs for classification and object detection yield the main findings that (1) the stability of concept retrieval can be enhanced through dimensionality reduction via data aggregation, and (2) in shallow layers where gradient instability is more pronounced, gradient smoothing techniques are advised. Finally, our approach provides valuable insights into selecting the appropriate layer and concept representation dimensionality, paving the way towards CA in safety-critical XAI applications.},
   archiveprefix = {arXiv},
   isbn = {978-3-031-44067-0},
+  preview = {mikriukov2023evaluating.svg},
   keywords = {Computer Science - Artificial Intelligence,Computer Science - Computer Vision and Pattern Recognition,Computer Science - Machine Learning,Concept Analysis,Concept Stability,Semantic Concepts}
 }
 
@@ -152,10 +164,13 @@
   author = {Mikriukov, Georgii and Schwalbe, Gesina and Hellert, Christian and Bade, Korinna},
   year = 2023,
   month = apr,
+  eprint = {2305.07663},
   publisher = {Springer},
   address = {Lisbon, Portugal},
   url = {https://project.inria.fr/aimlai/files/2023/10/2_AIMLAI2023_paper.pdf},
-  abstract = {Safety-critical applications require transparency in artificial intelligence (AI) components, but widely used convolutional neural networks (CNNs) widely used for perception tasks lack inherent interpretability. Hence, insights into what CNNs have learned are primarily based on performance metrics, because these allow, e.g., for cross-architecture CNN comparison. However, these neglect how knowledge is stored inside. To tackle this yet unsolved problem, our work proposes two methods for estimating the layer-wise similarity between semantic information inside CNN latent spaces. These allow insights into both the flow and likeness of semantic information within CNN layers, and into the degree of their similarity between different network architectures. As a basis, we use two renowned explainable artificial intelligence (XAI) techniques, which are used to obtain concept activation vectors, i.e., global vector representations in the latent space. These are compared with respect to their activation on test inputs. When applied to three diverse object detectors and two datasets, our methods reveal that (1) similar semantic concepts are learned regardless of the CNN architecture, and (2) similar concepts emerge in similar relative layer depth, independent of the total number of layers. Finally, our approach poses a promising step towards semantic model comparability and comprehension of how different CNNs process semantic information.}
+  abstract = {Safety-critical applications require transparency in artificial intelligence (AI) components, but widely used convolutional neural networks (CNNs) widely used for perception tasks lack inherent interpretability. Hence, insights into what CNNs have learned are primarily based on performance metrics, because these allow, e.g., for cross-architecture CNN comparison. However, these neglect how knowledge is stored inside. To tackle this yet unsolved problem, our work proposes two methods for estimating the layer-wise similarity between semantic information inside CNN latent spaces. These allow insights into both the flow and likeness of semantic information within CNN layers, and into the degree of their similarity between different network architectures. As a basis, we use two renowned explainable artificial intelligence (XAI) techniques, which are used to obtain concept activation vectors, i.e., global vector representations in the latent space. These are compared with respect to their activation on test inputs. When applied to three diverse object detectors and two datasets, our methods reveal that (1) similar semantic concepts are learned regardless of the CNN architecture, and (2) similar concepts emerge in similar relative layer depth, independent of the total number of layers. Finally, our approach poses a promising step towards semantic model comparability and comprehension of how different CNNs process semantic information.},
+  archiveprefix = {arXiv},
+  preview = {mikriukov2023revealing.svg}
 }
 
 @inproceedings{mikriukov2024unveiling,
@@ -165,14 +180,17 @@
   author = {Mikriukov, Georgii and Schwalbe, Gesina and Motzkus, Franz and Bade, Korinna},
   editor = {Longo, Luca and Lapuschkin, Sebastian and Seifert, Christin},
   year = 2024,
+  eprint = {2403.16782},
   pages = {92--116},
   publisher = {Springer Nature Switzerland},
   address = {Cham},
   doi = {10.1007/978-3-031-63787-2_6},
   url = {http://arxiv.org/abs/2403.16782},
   abstract = {Adversarial attacks (AAs) pose a significant threat to the reliability and robustness of deep neural networks. While the impact of these attacks on model predictions has been extensively studied, their effect on the learned representations and concepts within these models remains largely unexplored. In this work, we perform an in-depth analysis of the influence of AAs on the concepts learned by convolutional neural networks (CNNs) using eXplainable artificial intelligence (XAI) techniques. Through an extensive set of experiments across various network architectures and targeted AA techniques, we unveil several key findings. First, AAs induce substantial alterations in the concept composition within the feature space, introducing new concepts or modifying existing ones. Second, the adversarial perturbation operation itself can be linearly decomposed into a global set of latent vector components, with a subset of these being responsible for the attack's success. Notably, we discover that these components are target-specific, i.e., are similar for a given target class throughout different AA techniques and starting classes. Our findings provide valuable insights into the nature of AAs and their impact on learned representations, paving the way for the development of more robust and interpretable deep learning models, as well as effective defenses against adversarial threats.},
+  archiveprefix = {arXiv},
   favorite = {true},
   isbn = {978-3-031-63787-2},
+  preview = {mikriukov2024unveiling.svg},
   keywords = {Adversarial Attack,Computer Science - Artificial Intelligence,Computer Science - Computer Vision and Pattern Recognition,Computer Science - Machine Learning,Concept Activation Vectors,Concept Discovery,Concept-based XAI,Security}
 }
 
@@ -182,12 +200,15 @@
   year = 2025,
   month = may,
   journal = {International Journal of Computer Vision},
+  eprint = {2311.14435},
   pages = {5649--5699},
   issn = {1573-1405},
   doi = {10.1007/s11263-025-02446-y},
   url = {https://doi.org/10.1007/s11263-025-02446-y},
   abstract = {Insights into the learned latent representations are imperative for verifying deep neural networks (DNNs) in critical computer vision (CV) tasks. Therefore, state-of-the-art supervised Concept-based eXplainable Artificial Intelligence (C-XAI) methods associate user-defined concepts like ``car'' each with a single vector in the DNN latent space (concept embedding vector). In the case of concept segmentation, these linearly separate between activation map pixels belonging to a concept and those belonging to background. Existing methods for concept segmentation, however, fall short of capturing implicitly learned sub-concepts (e.g., the DNN might split car into ``proximate car'' and ``distant car''), and overlap of user-defined concepts (e.g., between ``bus'' and ``truck''). In other words, they do not capture the full distribution of concept representatives in latent space. For the first time, this work shows that these simplifications are frequently broken and that distribution information can be particularly useful for understanding DNN-learned notions of sub-concepts, concept confusion, and concept outliers. To allow exploration of learned concept distributions, we propose a novel local concept analysis framework. Instead of optimizing a single global concept vector on the complete dataset, it generates a local concept embedding (LoCE) vector for each individual sample. We use the distribution formed by LoCEs to explore the latent concept distribution by fitting Gaussian mixture models (GMMs), hierarchical clustering, and concept-level information retrieval and outlier detection. Despite its context sensitivity, our method's concept segmentation performance is competitive to global baselines. Analysis results are obtained on three datasets and six diverse vision DNN architectures, including vision transformers (ViTs). The code is available at https://github.com/continental/localconcept-embeddings.},
+  archiveprefix = {arXiv},
   favorite = {true},
+  preview = {mikriukov2025local.svg},
   keywords = {Categorization,Computer Science - Artificial Intelligence,Computer Science - Computer Vision and Pattern Recognition,Concept Formation,Conceptual Analysis,Distribution Theory,Explainable AI (XAI),Global explanations,Interpretability,Local explanations,Machine Learning,Neural encoding,Semantic concept}
 }
 
@@ -197,9 +218,12 @@
   booktitle = {Proceedings of the {{IEEE}}/{{CVF Conference}} on {{Computer Vision}} and {{Pattern Recognition}}},
   author = {Mitra, Pallavi and Schwalbe, Gesina and Klein, Nadja},
   year = 2024,
+  eprint = {2405.20876},
   pages = {3542--3552},
   url = {https://openaccess.thecvf.com/content/CVPR2024W/SAIAD/html/Mitra_Investigating_Calibration_and_Corruption_Robustness_of_Post-hoc_Pruned_Perception_CNNs_CVPRW_2024_paper.html},
-  abstract = {Convolutional Neural Networks (CNNs) have achieved state-of-the-art performance in many computer vision tasks. However, high computational and storage demands hinder their deployment into resource-constrained environments, such as embedded devices. Model pruning helps to meet these restrictions by reducing the model size, while maintaining superior performance. Meanwhile, safety-critical applications pose more than just resource and performance constraints. In particular, predictions must not be overly confident, i.e., provide properly calibrated uncertainty estimations (proper uncertainty calibration), and CNNs must be robust against corruptions like naturally occurring input perturbations (natural corruption robustness). This work investigates the important trade-off between uncertainty calibration, natural corruption robustness, and performance for current state-of-research post-hoc CNN pruning techniques in the context of image classification tasks. Our study reveals that post-hoc pruning substantially improves the model's uncertainty calibration, performance, and natural corruption robustness, sparking hope for safe and robust embedded CNNs. Furthermore, uncertainty calibration and natural corruption robustness are not mutually exclusive targets under pruning, as evidenced by the improved safety aspects obtained by post-hoc unstructured pruning with increasing compression.}
+  abstract = {Convolutional Neural Networks (CNNs) have achieved state-of-the-art performance in many computer vision tasks. However, high computational and storage demands hinder their deployment into resource-constrained environments, such as embedded devices. Model pruning helps to meet these restrictions by reducing the model size, while maintaining superior performance. Meanwhile, safety-critical applications pose more than just resource and performance constraints. In particular, predictions must not be overly confident, i.e., provide properly calibrated uncertainty estimations (proper uncertainty calibration), and CNNs must be robust against corruptions like naturally occurring input perturbations (natural corruption robustness). This work investigates the important trade-off between uncertainty calibration, natural corruption robustness, and performance for current state-of-research post-hoc CNN pruning techniques in the context of image classification tasks. Our study reveals that post-hoc pruning substantially improves the model's uncertainty calibration, performance, and natural corruption robustness, sparking hope for safe and robust embedded CNNs. Furthermore, uncertainty calibration and natural corruption robustness are not mutually exclusive targets under pruning, as evidenced by the improved safety aspects obtained by post-hoc unstructured pruning with increasing compression.},
+  archiveprefix = {arXiv},
+  preview = {mitra2024investigating.png}
 }
 
 @inproceedings{paulke2026local,
@@ -212,7 +236,8 @@
   publisher = {i6doc.com},
   address = {Bruges, Belgium},
   doi = {10.14428/esann/2026.ES2026-85},
-  isbn = {978-2-87587-095-7}
+  isbn = {978-2-87587-095-7},
+  preview = {paulke2026local.png}
 }
 
 @inproceedings{rabold2020expressive,
@@ -222,12 +247,15 @@
   editor = {Schmid, Ute and Kl{\"u}gl, Franziska and Wolter, Diedrich},
   year = 2020,
   series = {Lecture {{Notes}} in {{Computer Science}}},
+  eprint = {2105.07371},
   pages = {148--162},
   publisher = {Springer International Publishing},
   address = {Bamberg, Germany},
   doi = {10.1007/978-3-030-58285-2_11},
   abstract = {Explainable AI has emerged to be a key component for black-box machine learning approaches in domains with a high demand for reliability or transparency. Examples are medical assistant systems, and applications concerned with the General Data Protection Regulation of the European Union, which features transparency as a cornerstone. Such demands require the ability to audit the rationale behind a classifier's decision. While visualizations are the de facto standard of explanations, they come short in terms of expressiveness in many ways: They cannot distinguish between different attribute manifestations of visual features (e.g. eye open vs. closed), and they cannot accurately describe the influence of absence of, and relations between features. An alternative would be more expressive symbolic surrogate models. However, these require symbolic inputs, which are not readily available in most computer vision tasks. In this paper we investigate how to overcome this: We use inherent features learned by the network to build a global, expressive, verbal explanation of the rationale of a feed-forward convolutional deep neural network (DNN). The semantics of the features are mined by a concept analysis approach trained on a set of human understandable visual concepts. The explanation is found by an Inductive Logic Programming (ILP) method and presented as first-order rules. We show that our explanation is faithful to the original black-box model (The code for our experiments is available at https://github.com/mc-lovin-mlem/concept-embeddings-and-ilp/tree/ki2020).},
+  archiveprefix = {arXiv},
   isbn = {978-3-030-58285-2},
+  preview = {rabold2020expressive.png},
   keywords = {Armed uninhabited vehicle,Autonomous weapon system,Combat robot,Concept analysis,Concept embeddings,Explainable AI,Inductive Logic Programming,Preventive arms control}
 }
 
@@ -242,26 +270,29 @@
   issn = {1045-0823},
   doi = {10.24963/ijcai.2026/447},
   url = {https://www.ijcai.org/proceedings/2026/447},
-  abstract = {Electronic proceedings of IJCAI 2026},
+  abstract = {World models (WM) learn predictive representations from high-dimensional sensory input. However, their internal knowledge is implicit and often inadequate for systematic reasoning about object structure. Qualitative Spatial Reasoning (QSR) models provide explicit human-readable object descriptions under transformations. This paper shows that these two forms of modeling can be combined by injecting a QSR model into a WM to improve the WM reasoning abilities. Using a cube rotation setting inspired by the cube comparison test used in mental rotation tasks as a case study, we use a QSR model that captures the geometric relationships and transformation rules describing how features move across faces under discrete rotations. We translate this QSR model into differentiable constraints using Logic Tensor Networks (LTNs) to guide gradient based learning. These constraints are injected into the WM loss function to regularize its latent dynamics to satisfy the spatial constraints of rotation. The results show that under an extreme data scarce regime (10\%), baseline model's performance collapses to near zero, whereas our approach achieves above 90\% better performance relative to baseline. Our method consistently maintains high scores across all data regimes (\textasciitilde 80\%), for both in-distribution and out-of-distribution observations. This paper proposes a novel framework to infuse QSR knowledge inside WM to make learned latent dynamics logical. Code is available at: https:// github.com/ajayrao80/LtnDreamer/},
   favorite = {true},
+  preview = {ramachandra2026injecting.svg},
   keywords = {Computer Science - Artificial Intelligence,Computer Science - Machine Learning}
 }
 
 @unpublished{schwalbe2016neronmodelle,
-  title = {{Neron-Modelle elliptischer Kurven}},
+  title = {{[Bachelor Thesis] Neron-Modelle elliptischer Kurven}},
   author = {Schwalbe, Gesina},
   year = 2016,
   address = {University of Regensburg, Germany},
   url = {https://github.com/gesina/neron_models/blob/master/neron_models-onesided.pdf},
+  abbr = {uni-regensburg},
   copyright = {All rights reserved}
 }
 
 @unpublished{schwalbe2018immersions,
-  title = {Immersions and {{Stiefel-Whitney Classes}} of {{Manifolds}}},
+  title = {[{{Master Thesis}}] {{Immersions}} and {{Stiefel-Whitney Classes}} of {{Manifolds}}},
   author = {Schwalbe, Gesina},
   year = 2018,
   address = {University of Regensburg, Germany},
   url = {https://github.com/gesina/master_thesis/blob/master/Immersions_and_Stiefel-Whitney_Classes_of_Manifolds.pdf},
+  abbr = {uni-regensburg},
   abstract = {In 1944, Whitney's immersion theorem [Whi44] showed that every n-manifold can be immersed into real space of dimension 2n - 1. Thereby the following question arose: What is the minimum codimension k such that for every n-dimensional compact manifold there exists an immersion M {$\rightarrow$} R\_\textbraceleft n+k\textbraceright{} into real space? The immersion conjecture asserts that k = n-{$\alpha$}(n) where {$\alpha$}(n) is the number of ones in the binary notation of n. The goal of this thesis is to give a proof of a famous theorem by Massey [Mas60] that motivates this initial guess for k, and to prove the conjecture up to cobordism, which is a theorem by R. L. Brown [Bro71]. In both cases characteristic classes of manifolds will provide the key tooling. More precisely, details on the following aspects will be given: In Chapter 2, a famous result by Hirsch and Smale [Hir59] is used to turn the problem of finding an immersion of certain codimension into a problem of finding a certain vector bundle monomorphism. This then admits an obstruction by characteristic classes, which is shown to vanish exactly for codimensions k {$\geq$} n-{$\alpha$}(n) due to a theorem of Massey [Mas60] in Chapter 3, thus motivating the value of k in the immersion conjecture. Finally, a criterion due to Thom [Tho07] for indecomposability in the cobordism ring given by characteristic classes is the main ingredient for a theorem of R. L. Brown [Bro71], which states that the immersion conjecture is true up to cobordism. This is shown in detail in Chapter 4. Both of the main theorems discussed in this thesis---the one by Massey and the one by R. L. Brown---were important steps towards the proof of the immersion conjecture, which was finalized as recent as 1985 by R. L. Cohen [Coh85] building on previous efforts by E. H. Brown and F. P. Peterson. An outline of the proof can be found in Chapter 5.},
   copyright = {All rights reserved}
 }
@@ -273,7 +304,7 @@
   year = 2019,
   month = oct,
   address = {Kaiserslautern, Germany},
-  doi = {10.13140/RG.2.2.29392.74244},
+  doi = {10.13140/RG.2.2.29392.74244/1},
   url = {https://cscs19.cispa.saarland/files/cscs19_camera_ready/14_CSCS19-nn_safety_gaol_decomposition.pdf},
   abstract = {Neural networks (NNs) have become a key technology for solving highly complex tasks, and require integration into future safety argumentations. New safety relevant aspects introduced by NN based algorithms are: representativity of test cases, robustness, inner representation and logic, and failure detection for NNs. In this paper, a general argumentation structure for safety cases respecting these four aspects is proposed together with possible sources of evidence.},
   copyright = {All rights reserved}
@@ -289,6 +320,8 @@
   address = {Toulouse, France},
   url = {https://hal.archives-ouvertes.fr/hal-02442796},
   abstract = {Neural networks (NN) are prone to systematic faults which are hard to detect using the methods recommended by the ISO 26262 automotive functional safety standard. In this paper we propose a unified approach to two methods for NN safety argumentation: Assignment of human interpretable concepts to the internal representation of NNs to enable modularization and formal verification. Feasibility of the required concept embedding analysis is demonstrated in a minimal example and important aspects for generalization are investigated. The contribution of the methods is derived from a proposed generic argumentation structure for a NN model safety case.},
+  hal = {hal-02442796},
+  preview = {schwalbe2020concept.png},
   keywords = {concept enforcement,explainable AI,functional safety,goal structuring notation,ISO 26262,machine learning,neural networks}
 }
 
@@ -304,7 +337,8 @@
   doi = {10.1007/978-3-030-55583-2_29},
   url = {https://link.springer.com/chapter/10.1007/978-3-030-55583-2_29},
   abstract = {Deep neural networks (DNNs) are widely considered as a key technology for perception in high and full driving automation. However, their safety assessment remains challenging, as they exhibit specific insufficiencies: black-box nature, simple performance issues, incorrect internal logic, and instability. These are not sufficiently considered in existing standards on safety argumentation. In this paper, we systematically establish and break down safety requirements to argue the sufficient absence of risk arising from such insufficiencies. We furthermore argue why diverse evidence is highly relevant for a safety argument involving DNNs, and classify available sources of evidence. Together, this yields a generic approach and template to thoroughly respect DNN specifics within a safety argumentation structure. Its applicability is shown by providing examples of methods and measures following an example use case based on pedestrian detection.},
-  isbn = {978-3-030-55583-2}
+  isbn = {978-3-030-55583-2},
+  preview = {schwalbe2020structuring.svg}
 }
 
 @inproceedings{schwalbe2020survey,
@@ -316,7 +350,8 @@
   address = {Toulouse, France},
   url = {https://hal.archives-ouvertes.fr/hal-02442819},
   abstract = {Methods for safety assurance suggested by the ISO 26262 automotive functional safety standard are not sufficient for applications based on machine learning (ML). We provide a structured, certification oriented overview on available methods supporting the safety argumentation of a ML based system. It is sorted into life-cycle phases, and maturity of the approach as well as applicability to different ML types are collected. From this we deduce current open challenges: powerful solvers, inclusion of expert knowledge, validation of data representativity and model diversity, and model introspection with provable guarantees.},
-  copyright = {All rights reserved}
+  copyright = {All rights reserved},
+  hal = {hal-02442819}
 }
 
 @inproceedings{schwalbe2021verification,
@@ -328,13 +363,16 @@
   editor = {Maglogiannis, Ilias and Macintyre, John and Iliadis, Lazaros},
   year = 2021,
   series = {{{IFIP}} Advances in Information and Communication Technology},
+  eprint = {2105.06727},
   pages = {374--386},
   publisher = {Springer International Publishing},
   address = {Cham},
   doi = {10.1007/978-3-030-79150-6_30},
   url = {https://arxiv.org/abs/2105.06727},
   abstract = {The benefits of deep neural networks (DNNs) have become of interest for safety critical applications like medical ones or automated driving. Here, however, quantitative insights into the DNN inner representations are mandatory [10]. One approach to this is concept analysis, which aims to establish a mapping between the internal representation of a DNN and intuitive semantic concepts. Such can be sub-objects like human body parts that are valuable for validation of pedestrian detection. To our knowledge, concept analysis has not yet been applied to large object detectors, specifically not for sub-parts. Therefore, this work first suggests a substantially improved version of the Net2Vec approach [5] for post-hoc segmentation of sub-objects. Its practical applicability is then demonstrated on a new concept dataset by two exemplary assessments of three standard networks, including the larger Mask R-CNN model [9]: (1) the consistency of body part similarity, and (2) the invariance of internal representations of body parts with respect to the size in pixels of the depicted person. The findings show that the representation of body parts is mostly size invariant, which may suggest an early intelligent fusion of information in different size categories.},
-  isbn = {978-3-030-79150-6}
+  archiveprefix = {arXiv},
+  isbn = {978-3-030-79150-6},
+  preview = {schwalbe2021verification.svg}
 }
 
 @misc{schwalbe2022concept,
@@ -351,11 +389,12 @@
   url = {http://arxiv.org/abs/2203.13909},
   abstract = {Deep neural networks (DNNs) have found their way into many applications with potential impact on the safety, security, and fairness of human-machine-systems. Such require basic understanding and sufficient trust by the users. This motivated the research field of explainable artificial intelligence (XAI), i.e. finding methods for opening the "black-boxes" DNNs represent. For the computer vision domain in specific, practical assessment of DNNs requires a globally valid association of human interpretable concepts with internals of the model. The research field of concept (embedding) analysis (CA) tackles this problem: CA aims to find global, assessable associations of humanly interpretable semantic concepts (e.g., eye, bearded) with internal representations of a DNN. This work establishes a general definition of CA and a taxonomy for CA methods, uniting several ideas from literature. That allows to easily position and compare CA approaches. Guided by the defined notions, the current state-of-the-art research regarding CA methods and interesting applications are reviewed. More than thirty relevant methods are discussed, compared, and categorized. Finally, for practitioners, a survey of fifteen datasets is provided that have been used for supervised concept analysis. Open challenges and research directions are pointed out at the end.},
   archiveprefix = {arXiv},
+  preview = {schwalbe2022concept.svg},
   keywords = {Computer Science - Artificial Intelligence,Computer Science - Computer Vision and Pattern Recognition,Computer Science - Machine Learning,I.2.10,I.2.4,I.2.6,I.2.m,Statistics - Machine Learning}
 }
 
 @phdthesis{schwalbe2022concepta,
-  title = {Concept Embedding Analysis Based Methods for the Safety Assurance of Deep Neural Networks: {{Towards}} Safe Automotive Computer Vision Applications},
+  title = {[{{Doctoral Thesis}}] {{Concept}} Embedding Analysis Based Methods for the Safety Assurance of Deep Neural Networks: {{Towards}} Safe Automotive Computer Vision Applications},
   shorttitle = {Concept Embedding Analysis Based Methods for the Safety Assurance of Deep Neural Networks},
   author = {Schwalbe, Gesina},
   year = 2022,
@@ -364,6 +403,7 @@
   doi = {10.20378/irb-57172},
   url = {https://fis.uni-bamberg.de/handle/uniba/57172},
   abstract = {Deep neural networks (DNNs)  are handled as a key technology for  computer vision (CV) in automated driving and similar safety critical domains. For admission to market, the safe operation of such systems has to be ensured. However,  DNNs  come along with properties like complexity and opaqueness. These make new approaches towards safety argumentation and evidence acquisition inevitable. This thesis both identifies and tackles key practical issues associated with safety assurance of  convolutional deep neural networks (CNNs)  in automotive computer vision applications. The key practical issue handled here is that many safety requirements origin from symbolic domain knowledge which relate semantic concepts from natural language, such as ``eyes usually belong to an obstacle''. That is a problem since outputs of typical object detection CNNs  are restricted to few semantic label classes, and both input and intermediate outputs are non-symbolic. This thesis bridges this gap using methods from  concept embedding analysis (CA). CA research tries to associate semantic concepts with items in the DNN  intermediate outputs, thus providing access to symbolic knowledge encoded in the model. A baseline  CA  method is chosen according to a broad literature analysis, and, in the course of several experimental studies, substantially improved regarding efficiency and performance. This allowed for the first time to successfully apply CA to state-of-the-art CNNs  for object detection. Based on the improved  CA  method, diverse approaches to provide evidence for different types of symbolic safety requirements are developed. Concretely,  CA  is used (1) to verify correct encoding of semantic relations, (2) to build global, interpretable, and inspectable proxy models, and it is used (3) as part of a framework for inspection and verification of compliance with symbolic fuzzy logic rules. Applicability of the approaches is shown and evaluated on several state-of-the-art object detector  CNNs  and backends of such. Lastly, the contribution of  CA -based evidence generation to safety assurance is highlighted. A template for a safety argumentation structure is developed, and a broad review of existing  DNN  specific evidence generation methods is conducted. This reveals the need for the  CA -based methods developed in this thesis, and properly positions them in the overall safety argument. Altogether, the works in this thesis constitute a solid step towards safer usage of  DNNs  in automotive  CV  applications.},
+  preview = {schwalbe2022concepta.svg},
   school = {Otto-Friedrich-Universit\"at Bamberg, Fakult\"at Wirtschaftsinformatik und Angewandte Informatik}
 }
 
@@ -380,6 +420,7 @@
   url = {https://arxiv.org/abs/2201.00572},
   abstract = {One major drawback of deep convolutional neural networks (CNNs) for use in safety critical applications is their black-box nature. This makes it hard to verify or monitor complex, symbolic requirements on already trained computer vision CNNs. In this work, we present a simple, yet effective, approach to verify that a CNN complies with symbolic predicate logic rules which relate visual concepts. It is the first that (1) does not modify the CNN, (2) may use visual concepts that are no CNN in- or output feature, and (3) can leverage continuous CNN confidence outputs. To achieve this, we newly combine methods from explainable artificial intelligence and logic: First, using supervised concept embedding analysis, the output of a CNN is post-hoc enriched by concept outputs. Second, rules from prior knowledge are modelled as truth functions that accept the CNN outputs, and can be evaluated with little computational overhead. We here investigate the use of fuzzy logic, i.e., continuous truth values, and of proper output calibration, which both theoretically and practically show slight benefits. Applicability is demonstrated on state-of-the-art object detectors for three verification use-cases, where monitoring of rule breaches can reveal detection errors.},
   archiveprefix = {arXiv},
+  preview = {schwalbe2022enabling.svg},
   keywords = {Computer Science - Computer Vision and Pattern Recognition,Computer Science - Logic in Computer Science,Computer Science - Machine Learning,I.2.10,I.2.4,I.6.4}
 }
 
@@ -399,6 +440,7 @@
   abstract = {In the meantime, a wide variety of terminologies, motivations, approaches, and evaluation criteria have been developed within the research field of explainable artificial intelligence (XAI). With the amount of XAI methods vastly growing, a taxonomy of methods is needed by researchers as well as practitioners: To grasp the breadth of the topic, compare methods, and to select the right XAI method based on traits required by a specific use-case context. Many taxonomies for XAI methods of varying level of detail and depth can be found in the literature. While they often have a different focus, they also exhibit many points of overlap. This paper unifies these efforts and provides a complete taxonomy of XAI methods with respect to notions present in the current state of research. In a structured literature analysis and meta-study, we identified and reviewed more than 50 of the most cited and current surveys on XAI methods, metrics, and method traits. After summarizing them in a survey of surveys, we merge terminologies and concepts of the articles into a unified structured taxonomy. Single concepts therein are illustrated by more than 50 diverse selected example methods in total, which we categorize accordingly. The taxonomy may serve both beginners, researchers, and practitioners as a reference and wide-ranging overview of XAI method traits and aspects. Hence, it provides foundations for targeted, use-case-oriented, and context-sensitive future research.},
   archiveprefix = {arXiv},
   favorite = {true},
+  preview = {schwalbe2023comprehensive.svg},
   keywords = {Computer Science - Artificial Intelligence,Computer Science - Machine Learning,Explainable artificial intelligence,I.2.0,I.2.6,I.2.m,Interpretability,Meta-analysis,Review,Survey-of-surveys,Taxonomy}
 }
 
@@ -411,6 +453,7 @@
   url = {https://patents.google.com/patent/US20230111973A1/en},
   assignee = {Continental Automotive Technologies GmbH},
   nationality = {US},
+  preview = {schwalbe2023method.png},
   keywords = {consistency,data,partial feature,trained,truth value}
 }
 
@@ -420,12 +463,15 @@
   author = {Schwalbe, Gesina and Mikriukov, Georgii and Heinert, Edgar and Gerolymatos, Stavros and Keser, Mert and Knoll, Alois and Rottmann, Matthias and M{\"u}tze, Annika},
   editor = {Guidotti, Riccardo and Schmid, Ute and Longo, Luca},
   year = 2026,
+  eprint = {2504.08602},
   pages = {45--71},
   publisher = {Springer Nature Switzerland},
   address = {Cham},
   doi = {10.1007/978-3-032-08330-2_3},
   abstract = {The thriving research field of concept-based explainable artificial intelligence (C-XAI) investigates how human-interpretable semantic concepts embed in the latent spaces of deep neural networks (DNNs). Post-hoc approaches therein use a set of examples to specify a concept, and determine its embeddings in DNN latent space~using data driven techniques. This proved useful to uncover biases between different target (foreground or concept) classes. However, given that the background is mostly uncontrolled during training, an important question has been left unattended so far: Are/to what extent are state-of-the-art, data-driven post-hoc C-XAI approaches themselves prone to biases with respect to~their backgrounds? E.g., wild animals mostly occur against vegetation backgrounds, and they seldom appear~on roads. Even simple and robust C-XAI methods might~abuse this shortcut for enhanced performance. A dangerous performance degradation of the concept-corner cases of animals on the road~could thus remain undiscovered. This work validates and thoroughly confirms that established Net2Vec-based concept segmentation techniques frequently capture background biases, including alarming ones, such as underperformance on road scenes. For the analysis,~we compare 3 established techniques from the domain of background randomization on \$\${$>$}50\$\${$>$}50concepts from 2 datasets, and 7 diverse~DNN architectures. Our results indicate that even low-cost setups can provide both valuable insight and improved background robustness. The code is available at: https://github.com/gesina/bg\_randomized\_loce.},
+  archiveprefix = {arXiv},
   isbn = {978-3-032-08330-2},
+  preview = {schwalbe2026background.svg},
   keywords = {Computer Science - Artificial Intelligence,Computer Science - Computer Vision and Pattern Recognition,Computer Science - Machine Learning}
 }
 
@@ -436,12 +482,15 @@
   year = 2026,
   month = sep,
   volume = {Main Track},
+  eprint = {2603.26798},
   pages = {724--734},
   issn = {1045-0823},
   doi = {10.24963/ijcai.2026/82},
   url = {https://www.ijcai.org/proceedings/2026/82},
-  abstract = {Electronic proceedings of IJCAI 2026},
+  abstract = {Vision-language model (VLM) encoders such as CLIP enable strong retrieval and zero-shot classification in a shared image--text embedding space, yet the semantic organization of this space is rarely inspected. We present a post-hoc framework to explain, verify, and align the semantic hierarchies induced by a VLM over a given set of child classes. First, we extract a binary hierarchy by agglomerative clustering of class centroids and name internal nodes by dictionary-based matching to a concept bank. Second, we quantify plausibility by comparing the extracted tree against human ontologies using efficient tree- and edge-level consistency measures, and we evaluate utility via explainable hierarchical tree-traversal inference with uncertainty-aware early stopping (UAES). Third, we propose an ontology-guided post-hoc alignment method that learns a lightweight embedding-space transformation, using UMAP to generate target neighborhoods from a desired hierarchy. Across 13 pretrained VLMs and 4 image datasets, our method finds systematic modality differences: image encoders are more discriminative, while text encoders induce hierarchies that better match human taxonomies. Overall, the results reveal a persistent trade-off between zero-shot accuracy and ontological plausibility and suggest practical routes to improve semantic alignment in shared embedding spaces.},
+  archiveprefix = {arXiv},
   favorite = {true},
+  preview = {schwalbe2026explaining.svg},
   keywords = {Computer Science - Artificial Intelligence,Computer Science - Machine Learning}
 }
 
@@ -451,9 +500,12 @@
   booktitle = {Proceedings of the {{IEEE}}/{{CVF Winter Conference}} on {{Applications}} of {{Computer Vision}}},
   author = {Shoeb, Youssef and Chan, Robin and Schwalbe, Gesina and Nowzad, Azarm and G{\"u}ney, Fatma and Gottschalk, Hanno},
   year = 2024,
+  eprint = {2309.04302},
   pages = {7396--7406},
   url = {https://openaccess.thecvf.com/content/WACV2024/html/Shoeb_Have_We_Ever_Encountered_This_Before_Retrieving_Out-of-Distribution_Road_Obstacles_WACV_2024_paper.html},
+  archiveprefix = {arXiv},
   isbn = {979-8-3503-1892-0},
+  preview = {shoeb2024have.svg},
   keywords = {Computer Science - Computer Vision and Pattern Recognition}
 }
 
@@ -463,12 +515,15 @@
   author = {Tiwari, Sparsh and Finzel, Bettina and Schwalbe, Gesina},
   year = 2026,
   month = sep,
+  eprint = {2608.22584},
   publisher = {PMLR},
   address = {Lisbon, Portugal},
   issn = {2640-3498},
   url = {https://openreview.net/forum?id=UFGinErSES},
-  abstract = {Transformer models, despite their exceptional capabilities in Natural Language Processing (NLP) and Vision tasks, like deep neural network models, often function as "black boxes" as their internal processes remain largely opaque due to their complex architectures. This work extends graph-based knowledge extraction techniques, previously applied to CNNs, to the domain of Transformer models. The inner mechanics of Transformer models are explored by constructing a co-activation graph from their encoder layers. The nodes of the graph represent the hidden unit within each encoder layer, while the edges represent the statistical correlations between these hidden units. The magnitude of co-activation, which is the correlation between activations of two hidden units, determines the strength of their connection within the graph. Our research is focused on encoder-only Transformer classifiers. We conducted experiments involving a custom-built Transformer and a pre-trained BERT model for an NLP task. We used graph analysis to detect semantically related class clusters and their impact on misclassification patterns. We demonstrate a positive correlation between class similarity and the frequency of classification errors.  Our findings suggest that co-activation graphs reveal structured, interpretable representations in Transformers, consistent with prior CNN findings on knowledge extraction.},
-  favorite = {true}
+  abstract = {Two-stage neuro-symbolic architectures provide an elegant paradigm for visual problem solving by cleanly separating connectionist perception of predefined symbols from possibly later defined relational reasoning thereon. However, anchoring high-level predicates into visual frames typically necessitates annotations that are expensive to acquire. In this work, we introduce the Dynamic Orthogonal Concept Bottleneck (D-OCB), an object-centric slot- VAE framework designed to extract human-aligned symbolic predicates under extremely weak supervision. D-OCB eliminates the arduous manual tuning of loss-balancing coef- ficients by dynamically learning optimal hyperparameter allocations during training. To infuse prior knowledge on independence of concept categories, in addition to standard re- construction self-supervision we penalize correlation across concept subspaces. Crucially, to combat the instability of very low supervision regimes, D-OCB incorporates a dynamic dimensionality allocation mechanism; this adaptive formulation allows well-represented concepts to yield latent dimensions to underperforming concepts that are lagging behind, effectively preventing representation collapse and significantly improving overall concept accuracy. Through an extensive empirical evaluation, we demonstrate that our framework achieves high concept alignment and downstream visual reasoning accuracy using minimal label budgets, matching or outperforming end-to-end paradigms},
+  archiveprefix = {arXiv},
+  favorite = {true},
+  preview = {tiwari2026weakly.svg}
 }
 
 @article{wainakh2025defenses,
@@ -482,6 +537,7 @@
   doi = {10.1109/OJVT.2025.3595705},
   url = {https://ieeexplore.ieee.org/document/11114904/},
   abstract = {Evasion attacks targeting perception systems, particularly image processing, pose a significant threat to the security, safety, and reliability of automated driving (AD). While a variety of defense methods have been proposed from research side, selecting a suitable one for industry use cases remains a challenge: Surveys and evaluations of state-of-the-art methods concentrate mostly on methodological instead of functional differences, and fail to draw a connection to defined industry requirements. The leaps in perception system complexity and automotive security standardization activities have widened this gap alarmingly. This survey aims to bridge concurrent research and novel practical application demands. For this we derive a concrete set of practical requirements from existing industry standards and automotive-specific requirements. This results in a novel, life-cycle inspired taxonomy and evaluation criteria for defense methods tailored to the industry applicability perspective. Lastly, we demonstrate the approach by reviewing and comparing a broad range of 78 state-of-the-art defense methods from literature in light of these requirements. We hope this work fosters research on defense method evaluation, and helps to bridge the gap between research and fast adoption in the automotive domain.},
+  preview = {wainakh2025defenses.svg},
   keywords = {adversarial attack,Artificial intelligence,Automotive engineering,autonomous driving,Data models,deep neural network,defense methods,Evasion attack,image-based model,Industries,perception system,Perturbation methods,Prevention and mitigation,Security,Surveys,Training,Training data}
 }
 
@@ -499,5 +555,6 @@
   url = {http://arxiv.org/abs/2205.04712},
   abstract = {The availability of representative datasets is an essential prerequisite for many successful artificial intelligence and machine learning models. However, in real life applications these models often encounter scenarios that are inadequately represented in the data used for training. There are various reasons for the absence of sufficient data, ranging from time and cost constraints to ethical considerations. As a consequence, the reliable usage of these models, especially in safety-critical applications, is still a tremendous challenge. Leveraging additional, already existing sources of knowledge is key to overcome the limitations of purely data-driven approaches. Knowledge augmented machine learning approaches offer the possibility of compensating for deficiencies, errors, or ambiguities in the data, thus increasing the generalization capability of the applied models. Even more, predictions that conform with knowledge are crucial for making trustworthy and safe decisions even in underrepresented scenarios. This work provides an overview of existing techniques and methods in the literature that combine data-driven models with existing knowledge. The identified approaches are structured according to the categories knowledge integration, extraction and conformity. In particular, we address the application of the presented methods in the field of autonomous driving.},
   archiveprefix = {arXiv},
+  preview = {wormann2023knowledge.png},
   keywords = {Computer Science - Machine Learning}
 }

@@ -6,6 +6,8 @@
   - Bib button: always shown, without the need for the field bibtex_show
   - Link button: shows the field url if there is no other link to the publication
   - Comment in italics: shows the field addendum instead of note, because note can contain private Zotero notes
+  - Preview images: read from figures/publication_preview instead of assets/img/publication_preview
+  - Abbreviations: shown as logo from figures/venue_logos if _data/venues.yml defines a logo for the field abbr
 {%- endcomment -%}
 {%- assign arxiv_id = entry.arxiv -%}
 {%- if arxiv_id == nil and entry.eprint and entry.archiveprefix == 'arXiv' -%}
@@ -18,7 +20,14 @@
   {% if site.enable_publication_thumbnails %}
     <div class="col col-sm-2 abbr">
       {%- if entry.abbr -%}
-        {%- if site.data.venues[entry.abbr] -%}
+        {%- if site.data.venues[entry.abbr].logo -%}
+          {%- assign venue = site.data.venues[entry.abbr] -%}
+          {%- assign venue_name = venue.name | default: entry.abbr -%}
+          {%- assign venue_logo = venue.logo | prepend: '/figures/venue_logos/' | relative_url -%}
+          {% if venue.url %}<a href="{{ venue.url }}">{% endif %}
+          <img class="rounded w-100 mb-2" style="background-color: white" src="{{ venue_logo }}" alt="{{ venue_name }}" title="{{ venue_name }}">
+          {% if venue.url %}</a>{% endif %}
+        {%- elsif site.data.venues[entry.abbr] -%}
           {% assign venue_style = null %}
           {% if site.data.venues[entry.abbr].color != blank %}
             {% assign venue_style = site.data.venues[entry.abbr].color | prepend: 'style="background-color:' | append: '"' %}
@@ -53,13 +62,13 @@
           {% if entry.preview contains '://' %}
             {% assign preview_video_path = entry.preview %}
           {% else %}
-            {% assign preview_video_path = entry.preview | prepend: '/assets/img/publication_preview/' %}
+            {% assign preview_video_path = entry.preview | prepend: '/figures/publication_preview/' %}
           {% endif %}
           {% include video.liquid path=preview_video_path class="preview z-depth-1 rounded" controls=true %}
         {% elsif entry.preview contains '://' %}
           <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
         {% else %}
-          {% assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' %}
+          {% assign entry_path = entry.preview | prepend: '/figures/publication_preview/' %}
           {%
             include figure.liquid
             loading="eager"

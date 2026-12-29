@@ -1,0 +1,13 @@
+# Display of the values of the bib field `abbr` (Zotero Extra field: `tex.abbr: <key>`).
+# Options per key:
+#   logo:  image file in figures/venue_logos/, shown instead of the text badge
+#   name:  alternative text and tooltip of the logo
+#   url:   link target
+#   color: background color of the text badge (without logo)
+
+# Logo source: https://www.historisches-lexikon-bayerns.de/Lexikon/Datei:Logo_Universitaet_Regensburg.jpg
+# (Universität Regensburg, Marketing & Kommunikation)
+uni-regensburg:
+  logo: uni-regensburg.jpg
+  name: University of Regensburg
+  url: https://www.uni-regensburg.de

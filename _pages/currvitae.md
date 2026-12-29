@@ -1,5 +1,9 @@
 ---
+layout: page
 title: CV
+permalink: /currvitae.html
+nav: true
+nav_order: 2
 ---
 
 Find below a short version of my curriculum vitae (see also [LinkedIn][linkedin]).

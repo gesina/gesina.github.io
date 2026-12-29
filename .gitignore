@@ -1,0 +1,13 @@
+_site
+.bundle
+.DS_Store
+.idea
+.jekyll-cache
+.jekyll-metadata
+.ruby-version
+.sass-cache
+.tweet-cache
+# third-party libraries, downloaded at build time (see third_party_libraries in _config.yml)
+assets/libs/
+node_modules/
+vendor

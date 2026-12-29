@@ -1,19 +1,23 @@
 ---
+layout: page
 title: Publications
+permalink: /publications.html
+nav: true
+nav_order: 1
 ---
 
 Below find selected publications, talks, and reviewing activities by me.
 More details about my publications at my [ORCID][orcid] or [Google Scholar][googlescholar] profiles.
 
-## Selected Publications<sup><a href="https://orcid.org/0000-0003-2690-2478"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width:1em;margin:0em;padding:0em;margin-right:.5em;vertical-align:middle;" alt="ORCID iD icon">0000-0003-2690-2478</a></sup>
+## Selected Publications<sup><a href="https://orcid.org/0000-0003-2690-2478"><i class="ai ai-orcid"></i> 0000-0003-2690-2478</a></sup>
 
-- Mikriukov, Georgii, **Gesina Schwalbe**, Franz Motzkus, and Korinna Bade. 2024. “Unveiling the Anatomy of Adversarial Attacks: Concept-Based XAI Dissection of CNNs.” In *Explainable Artificial Intelligence* (Proc. *2nd World Conf. eXplainable Artificial Intelligence*), 92–116. Cham: Springer Nature Switzerland. DOI: [10.1007/978-3-031-63787-2_6](https://doi.org/10.1007/978-3-031-63787-2_6). [https://arxiv.org/abs/2403.16782](https://arxiv.org/abs/2403.16782)
-- Mikriukov, Georgii, **Gesina Schwalbe**, Christian Hellert, and Korinna Bade. 2023. “Evaluating the Stability of Semantic Concept Representations in CNNs for Robust Explainability“. In *Proc. 1st World Conf. eXplainable Artificial Intelligence*. Springer. [https://arxiv.org/abs/2304.14864](https://arxiv.org/abs/2304.14864). *(Best Industry Paper Award)*
-- **Schwalbe**, **Gesina**, and Bettina Finzel. 2023. “A comprehensive taxonomy for explainable artificial intelligence: A systematic survey of surveys on methods and concepts.” Data Mining and Knowledge Discovery, pp. 1-59. [https://doi.org/10.1007/s10618-022-00867-8](https://doi.org/10.1007/s10618-022-00867-8).
-- **Schwalbe**, **Gesina**, Christian Wirth, and Ute Schmid. 2022. “Enabling Verification of Deep Neural Networks in Perception Tasks Using Fuzzy Logic and Concept Embeddings.” Preprint. [https://arxiv.org/abs/2201.00572](https://arxiv.org/abs/2201.00572).
-- **Schwalbe**, **Gesina**. 2021. “Verification of Size Invariance in DNN Activations Using Concept Embeddings.” In AIAI 2021: Artificial Intelligence Applications and Innovations. IFIP Advances in Information and Communication Technology. Springer. [https://doi.org/10.1007/978-3-030-79150-6_30](https://doi.org/10.1007/978-3-030-79150-6_30). ([arXiv:2105.06727](https://arxiv.org/abs/2105.06727))
-- Rabold, Johannes, **Gesina Schwalbe**, and Ute Schmid. 2020. “Expressive Explanations of DNNs by Combining Concept Analysis with ILP.” In *KI 2020: Advances in Artificial Intelligence*, 148–62. Lecture Notes in Computer Science. Springer International Publishing. [https://doi.org/10.1007/978-3-030-58285-2_11](https://doi.org/10.1007/978-3-030-58285-2_11). ([arXiv:2105.07371](https://arxiv.org/abs/2105.07371))
+{% include bib_search.liquid %}
 
+<div class="publications">
+
+{% bibliography %}
+
+</div>
 
 ## Selected Talks
 ### Machine Learning

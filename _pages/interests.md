@@ -1,5 +1,9 @@
 ---
+layout: page
 title: Interests & Skills
+permalink: /interests.html
+nav: true
+nav_order: 3
 ---
 
 Some things I personally like and support are

@@ -349,6 +349,7 @@ filtered_bibtex_keywords:
   [
     abbr,
     abstract,
+    addendum,
     additional_info,
     altmetric,
     annotation,
@@ -359,6 +360,7 @@ filtered_bibtex_keywords:
     blog,
     code,
     dimensions,
+    favorite,
     google_scholar_id,
     hal,
     html,

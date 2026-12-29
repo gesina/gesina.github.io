@@ -7,7 +7,7 @@ profile:
   align: left
   image: me.jpg
 
-selected_papers: false # set to true to list the papers with the field selected={true}
+selected_papers: true # lists the papers with "tex.favorite: true" in the Zotero field Extra
 social: true # social icons at the bottom of the page
 ---
 

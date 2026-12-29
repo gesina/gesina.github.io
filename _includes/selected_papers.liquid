@@ -1,0 +1,7 @@
+{%- comment -%}
+  Overrides _includes/selected_papers.liquid from al_folio_core 1.0.15:
+  selects papers by the field favorite instead of selected.
+{%- endcomment -%}
+<div class="publications">
+  {% bibliography --group_by none --query @*[favorite=true]* %}
+</div>

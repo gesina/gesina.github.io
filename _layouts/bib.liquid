@@ -5,6 +5,7 @@
   - arXiv button: also uses the field eprint, or an arXiv link in the field url
   - Bib button: always shown, without the need for the field bibtex_show
   - Link button: shows the field url if there is no other link to the publication
+  - Comment in italics: shows the field addendum instead of note, because note can contain private Zotero notes
 {%- endcomment -%}
 {%- assign arxiv_id = entry.arxiv -%}
 {%- if arxiv_id == nil and entry.eprint and entry.archiveprefix == 'arXiv' -%}
@@ -212,9 +213,11 @@
     <div class="periodical">
       {{ periodical | strip }}
     </div>
-    <div class="periodical">
-      {{ entry.note | strip }}
-    </div>
+    {% if entry.addendum %}
+      <div class="periodical">
+        <em>{{ entry.addendum | strip }}</em>
+      </div>
+    {% endif %}
 
     <!-- Links/Buttons -->
     <div class="links">

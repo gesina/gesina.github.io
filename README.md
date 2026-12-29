@@ -20,11 +20,12 @@ in the format *Better BibTeX* (not Zotero's own *BibTeX*, which also exports pri
 notes and local file paths). With the export option *Keep updated*, Zotero rewrites the file on changes.
 Commit and push the file to update the homepage.
 
-Additional fields go to the *Extra* field of the Zotero item, one per line, for example:
+The field `addendum` is shown in italics below the publication.
+Papers with the field `favorite` are listed on the start page. Additional fields go to the *Extra* field of the Zotero item, one per line, for example:
 
     arXiv: 2304.14864
-    tex.award: Best Industry Paper Award
-    tex.selected: true
+    tex.addendum: Best Industry Paper Award. Authors ordered alphabetically.
+    tex.favorite: true
 
 ## Build locally
 
